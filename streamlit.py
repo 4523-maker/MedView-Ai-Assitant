@@ -19,7 +19,7 @@ st.set_page_config(
 # --- File Paths ---
 HISTORY_FILE = "patient_history.csv"
 LOGO_PATH = "mylogo.png" 
-MODEL_PATH = "D:/Project/best_resnet50.pth"
+MODEL_PATH = "best_resnet50.pth"
 
 # --- Helper Functions ---
 
